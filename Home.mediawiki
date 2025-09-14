@@ -1,0 +1,10 @@
+Welcome to the [https://fablabsion.ch/ FabLab Sion] Boombox wiki!
+
+<i>Photo here</i>
+
+The systems consists of:
+* a [[power supply]]
+* a [[Bluetooth audio receiver]]
+* an [[audio amplifier]]
+* a [[loudspeaker]]
+* an [[enclosure]] comprising the loudspeaker cabinet and the electronics
