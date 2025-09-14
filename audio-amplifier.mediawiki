@@ -1,0 +1,5 @@
+The audio amplifier is based on the [https://www.distrelec.ch/en/justboom-amp-audio-amplifier-board-pi-supply-jbm-008/p/30163324 JustBoom Amp] audio amplifier board.
+
+It processes 24&nbsp;bit audio at 192&nbsp;kHz
+and has a 2&nbsp;x&nbsp;55&nbsp;W peak output at 8&nbsp;Ohm (2&nbsp;x&nbsp;30&nbsp;W&nbsp;RMS).
+It uses a [https://www.ti.com/ Texas Instruments] [https://www.ti.com/product/TPA3118D2 TPA3118D2DAP] Class-D amplifier chip.
