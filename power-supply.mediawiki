@@ -6,3 +6,21 @@ The power supply generates:
 
 The Wondom [https://store.sure-electronics.com/product/712 18650 Lithium batteries controller board]
 can be powered by a DC voltage but also can draw power form solar cells.
+
+The [https://store.sure-electronics.com/product/749 cables kit] is not mandatory but is a good help at the prototyping stage.
+
+= DC/DC converters =
+
+== Amplifier power supply ==
+
+The Wondom [https://store.sure-electronics.com/product/625 DC/DC converter board]
+receives the output of the batteries controller board and generates an output voltage selectable from 9&nbsp;V to 24&nbsp;V selectable by 4&nbsp;switches.
+
+It can deliver up to 110&nbsp;W of power.
+
+It only starts to work as the batteries voltage reaches 11&nbsp;V.
+
+== Electronics power supply ==
+
+The audio receiver can be powered by a 5&nbsp;V step-down [https://www.adafruit.com/product/1385 DC/DC converter]
+powered from the batteries board.
