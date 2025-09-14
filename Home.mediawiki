@@ -2,9 +2,17 @@ Welcome to the [https://fablabsion.ch/ FabLab Sion] Boombox wiki!
 
 <i>Photo here</i>
 
+= System =
+
 The systems consists of:
 * a [[power supply]]
 * a [[Bluetooth audio receiver]]
 * an [[audio amplifier]]
 * a [[loudspeaker]]
 * an [[enclosure]] comprising the loudspeaker cabinet and the electronics
+
+= Spreadsheets =
+
+The spreadsheets, such as the Bill of Materials (BoM) have been generated with
+[https://gnome.pages.gitlab.gnome.org/gnumeric-web/ Gnumeric].
+The text based [https://en.wikipedia.org/wiki/XML XML] format of this application renders theses files optimal for the storage on [https://git-scm.com/ Git] types of repository platforms.
