@@ -1,0 +1,10 @@
+= Receiver board =
+
+The HW-770C [https://de.aliexpress.com/item/1005008596805525.html Bluetooth receiver board]
+can be connected to a smartphone and delivers a line out audio signal.
+
+It is to be powered from a 3.7&nbsp;V battery output up to a 5&nbsp;V USB supply.
+
+It has a 3.5&nbsp;mm stereo jack connector but also 3-pin solder pads.
+
+The board surface is 30&nbsp;x&nbsp;30&nbsp;mm<sup>2</sup>.
