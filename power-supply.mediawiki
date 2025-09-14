@@ -1,0 +1,8 @@
+The power supply generates:
+* a 24&nbsp;V supply for the audio amplifier
+* a 5&nbsp;V supply for the Bluetooth receiver
+
+= Battery board =
+
+The Wondom [https://store.sure-electronics.com/product/712 18650 Lithium batteries controller board]
+can be powered by a DC voltage but also can draw power form solar cells.
