@@ -3,7 +3,7 @@ The power supply generates:
 * a 5&nbsp;V supply for the Bluetooth receiver
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/fablab-sion/Boombox/Pictures/power_supply.jpg" />
+<img src="https://github.com/fablab-sion/Boombox/blob/main/Pictures/power_supply.jpg" />
 </div>
 
 = Battery board =
