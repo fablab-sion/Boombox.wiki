@@ -9,7 +9,7 @@ It has a 3.5&nbsp;mm stereo jack connector but also 3-pin solder pads.
 
 The board surface is 30&nbsp;x&nbsp;30&nbsp;mm<sup>2</sup>.
 
-Here an image with a Justboom amplifier:
+Here an image with a [https://www.distrelec.ch/en/justboom-amp-audio-amplifier-board-pi-supply-jbm-008/p/30163324 JustBoom amplifier] :
 <div align="center">
 <img src="https://github.com/fablab-sion/Boombox/blob/main/Pictures/BT+amp.jpg" />
 </div>
