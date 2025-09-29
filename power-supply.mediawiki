@@ -8,8 +8,8 @@ The power supply generates:
 
 = Battery board =
 
-The Wondom [https://store.sure-electronics.com/product/712 18650 Lithium batteries controller board]
-can be powered by a DC voltage but also can draw power form solar cells.
+The Wondom [https://store.sure-electronics.com/product/702 18650 Lithium batteries controller board]
+can be powered by a DC voltage of 5&nbsp;V to 24&nbsp;V but also can draw power form solar cells.
 
 The [https://store.sure-electronics.com/product/749 cables kit] is not mandatory but is a good help at the prototyping stage.
 
