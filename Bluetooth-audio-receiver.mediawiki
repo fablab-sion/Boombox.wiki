@@ -1,4 +1,6 @@
-= Receiver board =
+= Receiver boards =
+
+== Minimal receiver board ==
 
 The HW-770C [https://de.aliexpress.com/item/1005008596805525.html Bluetooth receiver board]
 can be connected to a smartphone and delivers a line out audio signal.
@@ -9,7 +11,18 @@ It has a 3.5&nbsp;mm stereo jack connector but also 3-pin solder pads.
 
 The board surface is 30&nbsp;x&nbsp;30&nbsp;mm<sup>2</sup>.
 
-Here an image with a [https://www.distrelec.ch/en/justboom-amp-audio-amplifier-board-pi-supply-jbm-008/p/30163324 JustBoom amplifier] :
+Here an image of the receiver together with a [https://www.distrelec.ch/en/justboom-amp-audio-amplifier-board-pi-supply-jbm-008/p/30163324 JustBoom amplifier] :
 <div align="center">
 <img src="https://github.com/fablab-sion/Boombox/blob/main/Pictures/BT+amp.jpg" />
 </div>
+
+The power supply and the audio have solder pads which can be fitted with JST-PH 2&nbsp;mm connectors.
+
+== Receiver board with DSP ==
+
+The [https://www.up2stream.net/products/up2stream-pro-receiver-board Up2stream Pro] Receiver Board
+allows many things including DSP.
+
+<i>provide an image with the amplifier</i>
+
+A very interesting feature is to be able to boost the low frequencies which seems to give the loudspeaker more volume.
