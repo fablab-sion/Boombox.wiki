@@ -6,7 +6,13 @@ The first step of the design process is driver selection, which is detailed in t
 By entering the driver's parameters into simulation software like WinISD, you can determine the optimal enclosure volume and configuration (sealed vs. ported).
 
 **_To-Do_**
-**_(WinSD Instructions)_**
+**_(WinSD Instructions)_**  
+
+Local: WinSD download: https://www.linearteam.org/  
+[WinSD YouTube Tutorial](https://www.youtube.com/watch?v=yZNeYBYGRKk)
+ 
+Online: Speaker Box Lite: https://speakerboxlite.com/  
+[SpeakerBoxLite YouTube Tutorial](https://www.youtube.com/watch?v=aXbO6malOkE)
 
 
 
