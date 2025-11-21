@@ -5,13 +5,13 @@ In this section, you will find all the 3D files and instructions for manufacturi
 The first step of the design process is driver selection, which is detailed in the [driver section](https://github.com/fablab-sion/Boombox/wiki/loudspeaker). 
 By entering the driver's parameters into simulation software like WinISD, you can determine the optimal enclosure volume and configuration (sealed vs. ported).
 
-ToDo
-(WinSD Instructions)
+**_To-Do_**
+**_(WinSD Instructions)_**
 
 
 
-## Tested Varients 
-|Unit ID|Tier Name|Battery|Port|DSP|Diy Amp|Approx. Cost|
+## Tested Variants 
+|Unit ID|Tier Name|Battery|Port|DSP|DIY Amp|Approx. Cost|
 |---|---|---|---|---|---|---|
 |00|MINIMALE|N|Y|N|N|150(CHF)|
 |01|INTERMÉDIAIRE|N|Y|Y|N|TBD(CHF)|
