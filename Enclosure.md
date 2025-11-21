@@ -2,7 +2,7 @@
 In this section, you will find all the 3D files and instructions for manufacturing the speaker enclosure.
 
 ## How does it work
-The first step of the design process is driver selection, which is detailed in the [driver section](https://github.com/fablab-sion/Boombox/wiki/loudspeaker) In addition the driver WinSD files can be found there. 
+The first step of the design process is driver selection, which is detailed in the [driver section,](https://github.com/fablab-sion/Boombox/wiki/loudspeaker) In addition the driver WinSD files can be found there. 
 By entering the driver's parameters into simulation software like WinISD, you can determine the optimal enclosure volume and configuration (sealed vs. ported).
 
 
