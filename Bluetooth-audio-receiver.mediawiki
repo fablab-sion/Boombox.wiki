@@ -18,11 +18,23 @@ Here an image of the receiver together with a [https://www.distrelec.ch/en/justb
 
 The power supply and the audio have solder pads which can be fitted with JST-PH 2&nbsp;mm connectors.
 
-== Receiver board with DSP ==
+== Receiver boards with DSP ==
 
-The [https://www.up2stream.net/products/up2stream-pro-receiver-board Up2stream Pro] Receiver Board
-allows many things including DSP.
+Digital Signal Processing (DSP) allows to twiddle the loudspeaker's frequency response.
+A simple filter can boost the low frequencies which seems to give the loudspeaker more volume.
+
+=== Up2Stream ===
+
+Up2Stream provide boards such as :
+* [https://www.up2stream.net/products/up2stream-mini-receiver-board Up2stream Mini] and [https://www.up2stream.net/products/up2stream-pro-receiver-board Up2stream Pro] preamplifiers
+* [https://www.up2stream.net/products/up2stream-amp-amplifier-board Up2Stream Amp] amplifier
+
+They provide many playback alternatives.
 
 <i>provide an image with the amplifier</i>
 
-A very interesting feature is to be able to boost the low frequencies which seems to give the loudspeaker more volume.
+=== Raspberry Pi ===
+
+The [https://www.raspberrypi.com/ Raspberry Pi] boards offer DSP capabilities with the help of [https://henquist.github.io/0.4.2/ CamillaDSP].
+
+[https://pinout.xyz/pinout/respeaker_2_mics_phat ReSpeaker 2 Mics pHAT pinout]
