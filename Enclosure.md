@@ -1,21 +1,22 @@
 # Enclosure
 In this section, you will find all the 3D files and instructions for manufacturing the speaker enclosure.
 
-## How does it work
-The first step of the design process is driver selection, which is detailed in the [driver section,](https://github.com/fablab-sion/Boombox/wiki/loudspeaker) In addition the driver WinSD files can be found there. 
+## Design
+The first step of the design process is driver selection, which is detailed in the [driver section](https://github.com/fablab-sion/Boombox/wiki/loudspeaker).
+
+### Volume and port
 By entering the driver's parameters into simulation software like WinISD, you can determine the optimal enclosure volume and configuration (sealed vs. ported).
 
+In order to work locally, install WinISD on your computer
+* on Windows, download the executable from https://www.linearteam.org/
+* on Linux (and Mac OS) one can use [Wine](https://github.com/fablab-sion/Boombox/wiki/Wine)
 
-**_To-Do_**
-**_(WinSD Instructions)_**  
+[WINISD for beginners](https://www.youtube.com/watch?v=yZNeYBYGRKk) provides a nice tutoprial as to its usage.
 
-Local: WinSD download: https://www.linearteam.org/  
-[WinSD YouTube Tutorial](https://www.youtube.com/watch?v=yZNeYBYGRKk)
- 
-Online: Speaker Box Lite: https://speakerboxlite.com/  
-[SpeakerBoxLite YouTube Tutorial](https://www.youtube.com/watch?v=aXbO6malOkE)
+*In addition the driver WinISD files can be found there.*
 
-
+If one prefers to work online, on can make use of [Speaker Box Lite](https://speakerboxlite.com/).
+Here a [SpeakerBoxLite YouTube Tutorial](https://www.youtube.com/watch?v=aXbO6malOkE)
 
 ## Tested Variants 
 |Unit ID|Tier Name|Battery|Port|DSP|DIY Amp|Approx. Cost|
