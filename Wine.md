@@ -34,3 +34,8 @@ Download [XSim](http://libinst.com/Xsim/) and install it for <code>Wine</code>:
 ```{bash}
 wine ~/Downloads/XSimSetup.exe
 ```
+
+Run it:
+```{bash}
+wine ~/.wine/drive_c/Program\ Files\ \(x86\)/XSim4/XSim.exe
+```
