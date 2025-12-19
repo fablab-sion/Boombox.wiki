@@ -16,7 +16,14 @@ Configure <code>Wine</code>:
 winecfg
 ```
 
-Download [WinISD](https://www.linearteam.org/) and install it:
+# WinISD
+
+Download [WinISD](https://www.linearteam.org/) and install it for <code>Wine</code>:
 ```{bash}
 wine ~/Downloads/winisd-07x.exe
+```
+
+Run it:
+```{bash}
+wine winisd &
 ```
