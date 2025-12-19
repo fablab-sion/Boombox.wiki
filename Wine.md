@@ -27,3 +27,10 @@ Run it:
 ```{bash}
 wine winisd &
 ```
+
+# XSim
+
+Download [XSim](http://libinst.com/Xsim/) and install it for <code>Wine</code>:
+```{bash}
+wine ~/Downloads/XSimSetup.exe
+```
