@@ -1,4 +1,6 @@
 The loudspeaker is a Dayton Audio [https://www.daytonaudio.com/product/1045/nd91-8-3-1-2-aluminum-cone-full-range-driver-8-ohm ND91-8 3-1/2"] 8&nbsp;Ohm aluminum cone full-range driver.
 
 It can handle up to 60&nbsp;W on a frequency range of 70&nbsp;Hz to 17'000&nbsp;Hz.
-§§
+
+A higher end alternative would be an SB Acoustics [https://sbacoustics.com/product/4-sb12pacr25-4-coax 4″ SB12PACR25-4-COAX]
+with a rated power handling of 30&nbsp;W for the woofer and 10&nbsp;W for the tweeter.
