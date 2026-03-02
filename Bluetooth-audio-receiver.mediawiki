@@ -1,6 +1,4 @@
-= Receiver boards =
-
-== Minimal receiver board ==
+= Minimal receiver board =
 
 The HW-770C [https://de.aliexpress.com/item/1005008596805525.html Bluetooth receiver board]
 can be connected to a smartphone and delivers a line out audio signal.
@@ -18,12 +16,12 @@ Here an image of the receiver together with a [https://www.distrelec.ch/en/justb
 
 The power supply and the audio have solder pads which can be fitted with JST-PH 2&nbsp;mm connectors.
 
-== Receiver boards with DSP ==
+= Receiver boards with DSP =
 
 Digital Signal Processing (DSP) allows to twiddle the loudspeaker's frequency response.
 A simple filter can boost the low frequencies which seems to give the loudspeaker more volume.
 
-=== Up2Stream ===
+== Up2Stream ==
 
 Up2Stream provide boards such as :
 * [https://www.up2stream.net/products/up2stream-mini-receiver-board Up2stream Mini] and [https://www.up2stream.net/products/up2stream-pro-receiver-board Up2stream Pro] preamplifiers
@@ -33,7 +31,26 @@ They provide many playback alternatives.
 
 <i>provide an image with the amplifier</i>
 
-=== Raspberry Pi ===
+=== Setup ===
+
+The Arylic [https://www.up2stream.net/ Up2Sream] boards can be configured with the
+[https://www.up2stream.net/pages/go-control-app 4stream or GO CONTROL] apps.
+
+Power the Arylic device and wait until the LED blinks slower than at power-on.
+Launch GO CONTROL and
+* click on the <code>+</code> sign to add a device
+* select the new device
+* select the Wi-Fi network and provide its password
+* provide the device a name
+
+The new device is ready.
+Click on it to set the audio input.
+
+Click on its icon and then on the settings knob to get its IP address.
+With a browser, navigate to this address and log-in as <code>admin</code>.
+This allows to control the device via Ethernet.
+
+== Raspberry Pi ==
 
 The [https://www.raspberrypi.com/ Raspberry Pi] (RPi) boards offer DSP capabilities with the help of [https://henquist.github.io/0.4.2/ CamillaDSP].
 
