@@ -31,6 +31,13 @@ They provide many playback alternatives.
 
 <i>provide an image with the amplifier</i>
 
+=== Connectors ===
+
+The following picture shows the connectors for the Up2stream Mini:
+<div align="center">
+<img src="https://github.com/fablab-sion/Boombox/blob/main/Pictures/connectors-up2stream_mini.svg" />
+</div>
+
 === Setup ===
 
 The Arylic [https://www.up2stream.net/ Up2Sream] boards can be configured with the
