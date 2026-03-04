@@ -13,6 +13,11 @@ can be powered by a DC voltage of 5&nbsp;V to 24&nbsp;V but also can draw power 
 
 The [https://store.sure-electronics.com/product/749 cables kit] is not mandatory but is a good help at the prototyping stage.
 
+The following picture shows the connectors for the battery board:
+<div align="center">
+<img src="https://github.com/fablab-sion/Boombox/blob/main/Pictures/connectors-battery_controller.svg" />
+</div>
+
 = DC/DC converters =
 
 == Amplifier power supply ==
