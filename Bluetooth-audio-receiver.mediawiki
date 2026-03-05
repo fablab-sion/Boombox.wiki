@@ -68,4 +68,4 @@ A [https://www.raspberrypi.com/products/raspberry-pi-zero-2-w RPi zero&nbsp;2&nb
 
 For a RPi Zero an interesting audio DAC candidate is the
 [https://shop.pimoroni.com/products/audio-dac-shim-line-out Audio DAC SHIM] hat.
-The [https://pinout.xyz GPIO] pins are 18, 19 and 21, as well as 5&nbsp;V and grounds.
+The [https://pinout.xyz GPIO] are [https://en.wikipedia.org/wiki/I2S I2S] pins 18, 19 and 21, as well as 5&nbsp;V and grounds.
