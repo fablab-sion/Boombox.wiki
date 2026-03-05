@@ -61,7 +61,7 @@ This allows to control the device via Ethernet.
 
 The [https://www.raspberrypi.com/ Raspberry Pi] (RPi) boards offer DSP capabilities with the help of [https://henquist.github.io/0.4.2/ CamillaDSP].
 
-A [https://www.raspberrypi.com/products/raspberry-pi-zero-w RPi zero&nbsp;2&nbsp;W] will be tiny.
+A tiny [https://www.raspberrypi.com/products/raspberry-pi-zero-w RPi zero&nbsp;W] will do the job.
 A [https://www.raspberrypi.com/products/raspberry-pi-zero-2-w RPi zero&nbsp;2&nbsp;W] will be even more effective.
 
 === Connectors ===
