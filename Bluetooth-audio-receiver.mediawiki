@@ -38,6 +38,13 @@ The following picture shows the connectors for the Up2stream Mini:
 <img src="https://github.com/fablab-sion/Boombox/blob/main/Pictures/connectors-up2stream_mini.svg" />
 </div>
 
+The LEDs are connected from the 3.3&nbsp;V to the LED control pins via a 1&nbsp;kΩ resistor.
+A common anode LED could limit the hardware on the surface of the board.
+
+The <code>source select</code> switch allows to change the audio input.
+
+The GPIO pins allow the usage of a rotary button to change the volume.
+
 === Setup ===
 
 The Arylic [https://www.up2stream.net/ Up2Sream] boards can be configured with the
