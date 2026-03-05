@@ -1,12 +1,31 @@
+= Off the shelf board =
+
 The audio amplifier is based on the [https://www.distrelec.ch/en/justboom-amp-audio-amplifier-board-pi-supply-jbm-008/p/30163324 JustBoom Amp] audio amplifier board.
 
 It processes 24&nbsp;bit audio at 192&nbsp;kHz
 and has a 2&nbsp;x&nbsp;55&nbsp;W peak output at 8&nbsp;Ohm (2&nbsp;x&nbsp;30&nbsp;W&nbsp;RMS).
 It uses a [https://www.ti.com/ Texas Instruments] [https://www.ti.com/product/TPA3118D2 TPA3118D2DAP] Class-D amplifier chip.
 
-=== Connectors ===
+Its great interest is to provide a 5&nbsp;V output which can be used to power the [[Bluetooth audio receiver]].
+
+== Connectors ==
 
 The following picture shows the connectors for the JustBoom Amp:
 <div align="center">
 <img src="https://github.com/fablab-sion/Boombox/blob/main/Pictures/connectors-justboom.svg" />
 </div>
+
+= Self designed board =
+
+The [https://github.com/fablab-sion FabLab Sion] boombox workshop includes the optional design of an audio amplifier board.
+
+== Analog input board ==
+
+The analog input amplifier board features a TI [https://www.ti.com/product/TPA3118D2 TPA3118D2] chip.
+
+== Digital input board ==
+
+Possible audio amplifier chips with no <code>MCLK</code> necessary input are:
+* TI [https://www.ti.com/product/TAS5825M TAS5825M] chip or replacements
+* Diodes [https://www.diodes.com/part/view/PAMS5826 PAMS5826]
+* Analog devices [https://www.analog.com/media/en/technical-documentation/data-sheets/MAX98365.pdf MAX98365]
