@@ -61,6 +61,11 @@ This allows to control the device via Ethernet.
 
 The [https://www.raspberrypi.com/ Raspberry Pi] (RPi) boards offer DSP capabilities with the help of [https://henquist.github.io/0.4.2/ CamillaDSP].
 
-For a RPi Zero a possible audio DAC candidate is the
+A [https://www.raspberrypi.com/products/raspberry-pi-zero-w RPi zero&nbsp;2&nbsp;W] will be tiny.
+A [https://www.raspberrypi.com/products/raspberry-pi-zero-2-w RPi zero&nbsp;2&nbsp;W] will be even more effective.
+
+=== Connectors ===
+
+For a RPi Zero an interesting audio DAC candidate is the
 [https://shop.pimoroni.com/products/audio-dac-shim-line-out Audio DAC SHIM] hat.
-The [https://pinout.xyz GPIO] are pins 18, 19 and 21, as well as 5&nbsp;V and grounds.
+The [https://pinout.xyz GPIO] pins are 18, 19 and 21, as well as 5&nbsp;V and grounds.
